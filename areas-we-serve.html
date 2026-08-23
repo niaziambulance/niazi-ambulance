@@ -1,87 +1,883 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Areas We Serve | Niazi Ambulance Service</title>
 
-    <meta name="description" content="Niazi Ambulance Service provides ambulance services in Mianwali, Islamabad, Rawalpindi, Lahore and surrounding areas. 24/7 patient transfer, ICU ambulance and emergency ambulance services.">
+    <meta name="description"
+          content="Niazi Ambulance Service provides 24/7 ambulance transportation from Mianwali to Islamabad, Lahore and other destinations across Pakistan.">
 
-    <meta name="keywords" content="ambulance service Mianwali, ambulance service Islamabad, ambulance service Rawalpindi, ambulance service Lahore, ICU ambulance, patient transfer ambulance">
+    <meta name="keywords"
+          content="ambulance service Mianwali, ambulance service Islamabad, ambulance service Lahore, ambulance service Pakistan, Mianwali ambulance, Islamabad ambulance, Lahore ambulance">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="canonical"
+          href="https://niaziambulance.github.io/niazi-ambulance/areas-we-serve.html">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .areas-header {
+            background: #111;
+            color: #fff;
+            padding: 18px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 3px 15px rgba(0,0,0,.15);
+        }
+
+        .areas-header-inner {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .areas-logo {
+            color: #fff !important;
+            text-decoration: none !important;
+            font-size: 20px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .areas-logo span {
+            display: block;
+            font-size: 11px;
+            font-weight: 400;
+            color: #ddd;
+            margin-top: 3px;
+        }
+
+        .areas-nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .areas-nav a {
+            color: #fff !important;
+            text-decoration: none !important;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .areas-nav a:hover {
+            color: #e52525 !important;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .areas-hero {
+            background:
+                linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)),
+                url("large-ambulance.jpg") center/cover no-repeat;
+
+            min-height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+            box-sizing: border-box;
+        }
+
+        .areas-hero-content {
+            max-width: 850px;
+            color: #fff;
+        }
+
+        .areas-small-title {
+            color: #ff3333;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .areas-hero h1 {
+            font-size: 45px;
+            margin: 0 0 18px;
+            font-weight: 800;
+        }
+
+        .areas-hero h1 span {
+            color: #e52525;
+        }
+
+        .areas-hero p {
+            color: #eee;
+            font-size: 17px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+
+        /* =========================
+           MAIN
+        ========================= */
+
+        .areas-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        .areas-section {
+            background: #fff;
+            border-radius: 18px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.07);
+        }
+
+        .areas-section h2 {
+            font-size: 30px;
+            margin-top: 0;
+            margin-bottom: 18px;
+            color: #111;
+        }
+
+        .areas-section h2::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 4px;
+            background: #e52525;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .areas-section p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+
+        /* =========================
+           SERVICE PAGE CARDS
+        ========================= */
+
+        .service-pages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .service-page-card {
+            background: #fafafa;
+            border: 1px solid #eee;
+            border-radius: 16px;
+            padding: 28px 22px;
+            text-align: center;
+            transition: .25s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .service-page-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 28px rgba(0,0,0,.10);
+        }
+
+        .service-page-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .service-page-card h3 {
+            margin: 0 0 10px;
+            color: #111;
+            font-size: 20px;
+        }
+
+        .service-page-card p {
+            margin: 0 0 22px;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .service-page-button {
+            display: inline-block;
+            background: #e52525;
+            color: #fff !important;
+            text-decoration: none !important;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .service-page-button:hover {
+            background: #b90000;
+        }
+
+
+        /* =========================
+           OTHER AREAS
+        ========================= */
+
+        .area-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .area-tag {
+            background: #111;
+            color: #fff;
+            padding: 9px 15px;
+            border-radius: 30px;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .service-item {
+            background: #f8f8f8;
+            border-left: 4px solid #e52525;
+            border-radius: 8px;
+            padding: 16px 18px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .areas-cta {
+            background: linear-gradient(135deg, #e52525, #b90000);
+            color: #fff;
+            text-align: center;
+            border-radius: 18px;
+            padding: 45px 25px;
+            margin-top: 30px;
+        }
+
+        .areas-cta h2 {
+            margin: 0 0 10px;
+            color: #fff;
+        }
+
+        .areas-cta p {
+            color: #fff;
+            margin-bottom: 25px;
+        }
+
+        .areas-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .areas-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 13px 22px;
+            border-radius: 9px;
+            background: #fff;
+            color: #111 !important;
+            text-decoration: none !important;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .areas-button.whatsapp {
+            background: #20c765;
+            color: #fff !important;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .areas-footer {
+            background: #111;
+            color: #ddd;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .areas-footer h2 {
+            color: #fff;
+            margin: 0 0 10px;
+        }
+
+        .areas-footer p {
+            margin: 7px 0;
+            font-size: 14px;
+        }
+
+        .areas-footer a {
+            color: #fff !important;
+            text-decoration: none !important;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            .areas-header-inner {
+                flex-direction: column;
+            }
+
+            .areas-nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px 16px;
+            }
+
+            .service-pages-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-list {
+                grid-template-columns: 1fr;
+            }
+
+            .areas-hero h1 {
+                font-size: 34px;
+            }
+
+            .areas-section {
+                padding: 28px 22px;
+            }
+
+        }
+
+
+        @media (max-width: 480px) {
+
+            .areas-hero {
+                min-height: 320px;
+                padding: 40px 18px;
+            }
+
+            .areas-hero h1 {
+                font-size: 30px;
+            }
+
+            .areas-hero p {
+                font-size: 14px;
+            }
+
+            .areas-container {
+                padding: 45px 14px;
+            }
+
+            .areas-section {
+                padding: 24px 18px;
+            }
+
+            .areas-section h2 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
 </head>
+
 
 <body>
 
-<header>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="areas-we-serve.html">Areas We Serve</a>
-        <a href="blog.html">Blog</a>
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="areas-header">
+
+    <div class="areas-header-inner">
+
+        <a href="index.html" class="areas-logo">
+
+            🚑 NIAZI AMBULANCE SERVICE
+
+            <span>
+                24/7 Emergency Ambulance Service
+            </span>
+
+        </a>
+
+
+        <nav class="areas-nav">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="index.html#services">
+                Services
+            </a>
+
+            <a href="areas-we-serve.html">
+                Areas We Serve
+            </a>
+
+            <a href="blog.html">
+                Blog
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="index.html#contact">
+                Contact
+            </a>
+
+        </nav>
+
+    </div>
+
 </header>
 
-<main>
 
-    <section>
-        <h1>Areas We Serve</h1>
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="areas-hero">
+
+    <div class="areas-hero-content">
+
+        <div class="areas-small-title">
+            NIAZI AMBULANCE SERVICE
+        </div>
+
+        <h1>
+            Areas <span>We Serve</span>
+        </h1>
 
         <p>
-            Niazi Ambulance Service provides reliable ambulance transportation
-            and patient transfer services across Mianwali and other major cities
-            of Pakistan.
+            We provide 24/7 ambulance transportation from Mianwali
+            to cities and destinations across Pakistan.
         </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+
+<main class="areas-container">
+
+
+    <!-- INTRO -->
+
+    <section class="areas-section">
+
+        <h2>
+            Our Service Areas
+        </h2>
+
+        <p>
+            Niazi Ambulance Service provides 24/7 ambulance transportation
+            in Mianwali and long-distance ambulance services to different
+            cities across Pakistan.
+        </p>
+
+        <p>
+            Our ambulance services are available for emergency transportation,
+            patient transfers, ICU ambulance services, oxygen support and
+            other medical transportation needs.
+        </p>
+
     </section>
 
-    <section>
-        <h2>Mianwali</h2>
+
+    <!-- EXISTING CITY PAGES -->
+
+    <section class="areas-section">
+
+        <h2>
+            Ambulance Services in Major Cities
+        </h2>
+
         <p>
-            24/7 ambulance service available throughout Mianwali and nearby areas.
+            Select a city below to learn more about our ambulance services
+            and transportation options in that area.
         </p>
+
+
+        <div class="service-pages-grid">
+
+
+            <!-- MIANWALI -->
+
+            <div class="service-page-card">
+
+                <div>
+
+                    <div class="service-page-icon">
+                        📍
+                    </div>
+
+                    <h3>
+                        Ambulance Service in Mianwali
+                    </h3>
+
+                    <p>
+                        24/7 ambulance transportation in Mianwali
+                        and nearby areas for emergency and patient
+                        transportation needs.
+                    </p>
+
+                </div>
+
+                <a
+                    href="ambulance-service-in-mianwali/"
+                    class="service-page-button">
+
+                    View Mianwali Service →
+
+                </a>
+
+            </div>
+
+
+            <!-- ISLAMABAD -->
+
+            <div class="service-page-card">
+
+                <div>
+
+                    <div class="service-page-icon">
+                        🏙️
+                    </div>
+
+                    <h3>
+                        Ambulance Service in Islamabad
+                    </h3>
+
+                    <p>
+                        Ambulance transportation and patient transfer
+                        services for patients travelling to or from
+                        Islamabad.
+                    </p>
+
+                </div>
+
+                <a
+                    href="ambulance-service-in-islamabad/"
+                    class="service-page-button">
+
+                    View Islamabad Service →
+
+                </a>
+
+            </div>
+
+
+            <!-- LAHORE -->
+
+            <div class="service-page-card">
+
+                <div>
+
+                    <div class="service-page-icon">
+                        🏥
+                    </div>
+
+                    <h3>
+                        Ambulance Service in Lahore
+                    </h3>
+
+                    <p>
+                        Long-distance ambulance transportation for
+                        patients travelling between Mianwali, Lahore
+                        and other destinations.
+                    </p>
+
+                </div>
+
+                <a
+                    href="ambulance-service-in-lahore/"
+                    class="service-page-button">
+
+                    View Lahore Service →
+
+                </a>
+
+            </div>
+
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>Islamabad</h2>
+
+    <!-- OTHER AREAS -->
+
+    <section class="areas-section">
+
+        <h2>
+            Other Areas Across Pakistan
+        </h2>
+
         <p>
-            Ambulance services for patient transportation, hospital transfers
-            and emergency transportation to and from Islamabad.
+            We also provide long-distance and intercity ambulance
+            transportation to other cities and destinations across
+            Pakistan, subject to availability and booking requirements.
         </p>
+
+
+        <div class="area-tags">
+
+            <span class="area-tag">
+                Bhakkar
+            </span>
+
+            <span class="area-tag">
+                Sargodha
+            </span>
+
+            <span class="area-tag">
+                Multan
+            </span>
+
+            <span class="area-tag">
+                Faisalabad
+            </span>
+
+            <span class="area-tag">
+                Peshawar
+            </span>
+
+            <span class="area-tag">
+                Quetta
+            </span>
+
+            <span class="area-tag">
+                Sialkot
+            </span>
+
+            <span class="area-tag">
+                Gujranwala
+            </span>
+
+            <span class="area-tag">
+                Karachi
+            </span>
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>Rawalpindi</h2>
+
+    <!-- AMBULANCE SERVICES -->
+
+    <section class="areas-section">
+
+        <h2>
+            Ambulance Services Available
+        </h2>
+
         <p>
-            Patient transfer and ambulance transportation services in Rawalpindi,
-            including hospital transfers.
+            Our ambulance transportation services include:
         </p>
+
+
+        <div class="service-list">
+
+            <div class="service-item">
+                🚑 Emergency Ambulance
+            </div>
+
+            <div class="service-item">
+                ❤️ ICU Ambulance
+            </div>
+
+            <div class="service-item">
+                🫁 Oxygen Support
+            </div>
+
+            <div class="service-item">
+                🏥 Patient Transfer
+            </div>
+
+            <div class="service-item">
+                🚐 Intercity Ambulance
+            </div>
+
+            <div class="service-item">
+                ⚰️ Dead Body Transport
+            </div>
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>Lahore</h2>
+
+    <!-- CTA -->
+
+    <section class="areas-cta">
+
+        <h2>
+            Need an Ambulance?
+        </h2>
+
         <p>
-            Long-distance ambulance transportation between Mianwali and Lahore
-            and other locations.
+            Contact Niazi Ambulance Service for 24/7 ambulance
+            booking and patient transportation.
         </p>
+
+
+        <div class="areas-buttons">
+
+            <a
+                href="tel:+923059129038"
+                class="areas-button">
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Ambulance Now
+
+            </a>
+
+
+            <a
+                href="https://wa.me/923059129038?text=Assalam-o-Alaikum%2C%20mujhe%20ambulance%20book%20karni%20hai."
+                target="_blank"
+                rel="noopener"
+                class="areas-button whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Book on WhatsApp
+
+            </a>
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>Other Areas</h2>
-        <p>
-            We also provide ambulance transportation to surrounding cities
-            and other locations across Pakistan, subject to availability.
-        </p>
-    </section>
 
 </main>
 
-<footer>
-    <p>© 2026 Niazi Ambulance Service. All Rights Reserved.</p>
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="areas-footer">
+
+    <h2>
+        🚑 NIAZI AMBULANCE SERVICE
+    </h2>
+
+    <p>
+        24/7 Emergency Ambulance Service
+    </p>
+
+    <p>
+        Serving Mianwali & All Pakistan
+    </p>
+
+    <p>
+        📞 0305-9129038
+    </p>
+
+
+    <p style="margin-top:20px;">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        &nbsp; | &nbsp;
+
+        <a href="about.html">
+            About Us
+        </a>
+
+        &nbsp; | &nbsp;
+
+        <a href="areas-we-serve.html">
+            Areas We Serve
+        </a>
+
+        &nbsp; | &nbsp;
+
+        <a href="blog.html">
+            Blog
+        </a>
+
+        &nbsp; | &nbsp;
+
+        <a href="index.html#contact">
+            Contact
+        </a>
+
+    </p>
+
+
+    <p style="margin-top:20px;">
+        © 2026 Niazi Ambulance Service. All Rights Reserved.
+    </p>
+
 </footer>
 
+
 </body>
-</html>
+
+    </html>
