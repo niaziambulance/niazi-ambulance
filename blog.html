@@ -121,6 +121,132 @@
         © 2026 Niazi Ambulance Service.
         All Rights Reserved.
     </p>
+    /* =========================
+   BLOG PAGE HEADER
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #111;
+}
+
+header {
+    background: #111 !important;
+    padding: 18px 20px !important;
+    box-shadow: 0 3px 12px rgba(0,0,0,.15);
+}
+
+header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    color: #e52525 !important;
+}
+
+
+/* =========================
+   BLOG AREA
+========================= */
+
+.blog-list-container {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.blog-list-container > h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.blog-list-card {
+    background: #fff;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+}
+
+.blog-list-card h2 {
+    margin: 0;
+}
+
+.blog-list-card h2 a {
+    color: #111 !important;
+    text-decoration: none !important;
+    font-size: 28px;
+}
+
+.blog-list-card h2 a:hover {
+    color: #e52525 !important;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #111 !important;
+    color: #fff !important;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 70px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    header nav {
+        gap: 14px;
+    }
+
+    header nav a {
+        font-size: 14px;
+    }
+
+    .blog-list-container {
+        margin: 25px auto;
+        padding: 18px;
+    }
+
+    .blog-list-container > h1 {
+        font-size: 32px;
+    }
+
+    .blog-list-card {
+        padding: 25px;
+    }
+
+    .blog-list-card h2 a {
+        font-size: 24px;
+    }
+
+}
 
 </footer>
 
