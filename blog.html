@@ -5,49 +5,279 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>
         Ambulance Service Blog | Niazi Ambulance Service
     </title>
 
     <meta name="description"
-        content="Read ambulance service information from Niazi Ambulance Service.">
+          content="Read helpful information about private ambulance services, emergency ambulance transportation, ICU ambulance services, patient transfers and long-distance ambulance services in Pakistan.">
 
-    <link rel="icon"
-        href="favicon.png"
-        type="image/png">
+    <meta name="robots"
+          content="index, follow">
 
-    <link rel="stylesheet"
-        href="style.css">
 
     <style>
 
-        .blog-list-container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 20px;
+        /* =========================
+           BASIC
+        ========================== */
+
+        * {
+            box-sizing: border-box;
         }
 
-        .blog-list-card {
-            background: #fff;
-            padding: 25px;
-            margin-top: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 25px rgba(0,0,0,.08);
+        html {
+            scroll-behavior: smooth;
         }
 
-        .blog-list-card h2 {
+        body {
             margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f6f8;
+            color: #111;
         }
 
-        .blog-list-card h2 a {
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 18px 15px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .brand {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .brand h2 {
+            margin: 0;
+            font-size: 21px;
+            font-weight: 800;
+            color: #fff;
+        }
+
+        .brand p {
+            margin: 5px 0 0;
+            font-size: 12px;
+            color: #ddd;
+        }
+
+
+        /* =========================
+           NAVIGATION
+        ========================== */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #e52525;
+        }
+
+
+        /* =========================
+           MAIN
+        ========================== */
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 45px 20px 70px;
+        }
+
+        .page-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-heading h1 {
+            margin: 0 0 15px;
+            font-size: 40px;
+            line-height: 1.2;
+        }
+
+        .page-heading p {
+            max-width: 750px;
+            margin: auto;
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* =========================
+           BLOG CARD
+        ========================== */
+
+        .blog-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        .blog-label {
+            color: #d92323;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .blog-card h2 {
+            margin: 0 0 15px;
+            font-size: 30px;
+            line-height: 1.3;
+        }
+
+        .blog-card h2 a {
             color: #111;
             text-decoration: none;
         }
 
-        .blog-list-card h2 a:hover {
+        .blog-card h2 a:hover {
+            color: #d92323;
+        }
+
+        .blog-card p {
+            margin: 0 0 22px;
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .read-button {
+            display: inline-block;
+            background: #d92323;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .read-button:hover {
+            background: #b71919;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+
+        footer p {
+            margin: 7px 0;
+            color: #ddd;
+            font-size: 13px;
+        }
+
+        .footer-links {
+            margin-top: 18px;
+        }
+
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 7px;
+            font-size: 13px;
+        }
+
+        .footer-links a:hover {
             color: #e52525;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================== */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 16px 10px;
+            }
+
+            .brand h2 {
+                font-size: 18px;
+            }
+
+            nav {
+                gap: 13px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            main {
+                padding: 35px 16px 55px;
+            }
+
+            .page-heading {
+                text-align: left;
+            }
+
+            .page-heading h1 {
+                font-size: 32px;
+            }
+
+            .page-heading p {
+                font-size: 15px;
+            }
+
+            .blog-card {
+                padding: 24px;
+            }
+
+            .blog-card h2 {
+                font-size: 25px;
+            }
+
+            .blog-card p {
+                font-size: 15px;
+            }
+
         }
 
     </style>
@@ -58,9 +288,157 @@
 <body>
 
 
+<!-- =========================
+     HEADER
+========================== -->
+
 <header>
 
-    <nav>
+    <div class="header-inner">
+
+        <div class="brand">
+
+            <h2>
+                🚑 NIAZI AMBULANCE SERVICE
+            </h2>
+
+            <p>
+                24/7 Emergency Ambulance Service
+            </p>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="services.html">
+                Services
+            </a>
+
+            <a href="areas-we-serve.html">
+                Areas We Serve
+            </a>
+
+            <a href="blog.html">
+                Blog
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+
+<!-- =========================
+     BLOG PAGE
+========================== -->
+
+<main>
+
+
+    <section class="page-heading">
+
+        <h1>
+            Niazi Ambulance Service Blog
+        </h1>
+
+        <p>
+            Helpful information about private ambulance services,
+            emergency ambulance transportation, patient transfers,
+            ICU ambulance services and long-distance ambulance
+            transportation in Pakistan.
+        </p>
+
+    </section>
+
+
+
+    <!-- =========================
+         PRIVATE AMBULANCE BLOG
+    ========================== -->
+
+    <article class="blog-card">
+
+        <div class="blog-label">
+            Ambulance Service Guide
+        </div>
+
+
+        <h2>
+
+            <a href="blog/private-ambulance-service-in-pakistan/">
+
+                Private Ambulance Service in Pakistan
+
+            </a>
+
+        </h2>
+
+
+        <p>
+
+            Learn when you may need a private ambulance,
+            different types of ambulance transportation,
+            emergency ambulance services, ICU ambulance,
+            oxygen-supported transportation, patient transfer
+            and long-distance ambulance services across Pakistan.
+
+        </p>
+
+
+        <a
+            href="blog/private-ambulance-service-in-pakistan/"
+            class="read-button">
+
+            Read Full Blog →
+
+        </a>
+
+    </article>
+
+
+</main>
+
+
+
+<!-- =========================
+     FOOTER
+========================== -->
+
+<footer>
+
+    <h3>
+        🚑 NIAZI AMBULANCE SERVICE
+    </h3>
+
+    <p>
+        24/7 Emergency Ambulance Service
+    </p>
+
+    <p>
+        Serving Mianwali & All Pakistan
+    </p>
+
+    <p>
+        📞 0305-9129038
+    </p>
+
+
+    <div class="footer-links">
 
         <a href="index.html">
             Home
@@ -74,10 +452,6 @@
             Areas We Serve
         </a>
 
-        <a href="blog.html">
-            Blog
-        </a>
-
         <a href="about.html">
             About Us
         </a>
@@ -86,167 +460,15 @@
             Contact
         </a>
 
-    </nav>
-
-</header>
+    </div>
 
 
-<main class="blog-list-container">
+    <p style="margin-top:20px;">
 
-    <h1>
-        Niazi Ambulance Service Blog
-    </h1>
-
-
-    <article class="blog-list-card">
-
-        <h2>
-
-            <a href="blog/private-ambulance-service-in-pakistan/">
-
-                Private Ambulance Service in Pakistan
-
-            </a>
-
-        </h2>
-
-    </article>
-
-</main>
-
-
-<footer>
-
-    <p>
         © 2026 Niazi Ambulance Service.
         All Rights Reserved.
+
     </p>
-    /* =========================
-   BLOG PAGE HEADER
-========================= */
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f5f6f8;
-    color: #111;
-}
-
-header {
-    background: #111 !important;
-    padding: 18px 20px !important;
-    box-shadow: 0 3px 12px rgba(0,0,0,.15);
-}
-
-header nav {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-header nav a {
-    color: #fff !important;
-    text-decoration: none !important;
-    font-size: 15px;
-    font-weight: 600;
-}
-
-header nav a:hover {
-    color: #e52525 !important;
-}
-
-
-/* =========================
-   BLOG AREA
-========================= */
-
-.blog-list-container {
-    max-width: 1000px;
-    margin: 45px auto;
-    padding: 20px;
-}
-
-.blog-list-container > h1 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.blog-list-card {
-    background: #fff;
-    padding: 30px;
-    margin-top: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0,0,0,.08);
-}
-
-.blog-list-card h2 {
-    margin: 0;
-}
-
-.blog-list-card h2 a {
-    color: #111 !important;
-    text-decoration: none !important;
-    font-size: 28px;
-}
-
-.blog-list-card h2 a:hover {
-    color: #e52525 !important;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    background: #111 !important;
-    color: #fff !important;
-    text-align: center;
-    padding: 45px 20px;
-    margin-top: 70px;
-}
-
-footer p {
-    margin: 0;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
-
-@media (max-width: 600px) {
-
-    header nav {
-        gap: 14px;
-    }
-
-    header nav a {
-        font-size: 14px;
-    }
-
-    .blog-list-container {
-        margin: 25px auto;
-        padding: 18px;
-    }
-
-    .blog-list-container > h1 {
-        font-size: 32px;
-    }
-
-    .blog-list-card {
-        padding: 25px;
-    }
-
-    .blog-list-card h2 a {
-        font-size: 24px;
-    }
-
-}
 
 </footer>
 
