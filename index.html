@@ -6,9 +6,9 @@
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+gtag('js', new Date());gtag('config', 'AW-18627588316');
 
-gtag('config', 'G-XBXGV4109N',);F
+gtag('config', 'G-XBXGV4109N');
 </script>
 <link rel="icon" href="favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
@@ -40,6 +40,20 @@ gtag('config', 'G-XBXGV4109N',);F
   }
 }
 </script>
+    <script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+    'send_to': 'AW-18627588316/J0jCCJWDhcodENzhqbJF',
+    'event_callback': callback
+  });
+  return false;
+}
+    </script>
 </head>
 
 <body>
@@ -204,19 +218,21 @@ gtag('config', 'G-XBXGV4109N',);F
       </div>
     </a>
 
-    <a href="https://wa.me/923059129038"
-       class="quick-action quick-whatsapp">
-      <span>💬</span>
-      <div>
-        <strong>BOOK AMBULANCE ON WHATSAPP</strong>
-        <small>Chat with us on WhatsApp</small>
-      </div>
-    </a>
+ 
+<a href="https://wa.me/923059129038"
+   class="quick-action quick-whatsapp"
+   onclick="return gtag_report_conversion('https://wa.me/923059129038');">
+  <span>💬</span>
+  <div>
+    <strong>BOOK AMBULANCE ON WHATSAPP</strong>
+    <small>Chat with us on WhatsApp</small>
+  </div>
+</a>
 
     <a href="https://maps.app.goo.gl/GxHsYLiKCK63PZyK7"
        target="_blank"
        rel="noopener noreferrer"
-       class="quick-action quick-directions">
+    z   class="quick-action quick-directions">
       <span>📍</span>
       <div>
         <strong>GET DIRECTIONS</strong>
